@@ -1,0 +1,45 @@
+{
+  "name": "ao-loot-logger",
+  "version": "13.3.0",
+  "description": "Logs loots grabbed by other players in Albion Online",
+  "main": "src/index.js",
+  "bin": "src/index.js",
+  "private": true,
+  "homepage": "https://github.com/matheussampaio/ao-loot-logger#readme",
+  "license": "GNU GPLv3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matheussampaio/ao-loot-logger.git"
+  },
+  "scripts": {
+    "build:exe": "pkg packaging/entry.js --config pkg.config.cjs --output ../LootLogger.exe && node packaging/apply-icon.js",
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "author": {
+    "name": "Matheus Sampaio",
+    "email": "matheus@sampaio.us",
+    "url": "https://matheus.sampaio.us/"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://www.buymeacoffee.com/matheussampaio"
+  },
+  "bugs": {
+    "url": "https://github.com/matheussampaio/ao-loot-logger/issues",
+    "email": "matheus@sampaio.us"
+  },
+  "keywords": [
+    "node",
+    "albion"
+  ],
+  "dependencies": {
+    "cap": "^0.2.1",
+    "winston": "^3.3.3"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.20.0",
+    "eslint": "^8.4.1",
+    "resedit": "^3.0.2"
+  }
+}
